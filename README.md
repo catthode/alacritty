@@ -54,6 +54,7 @@ Catthode is a high-contrast, retro-futuristic theme designed for prolonged shell
     Add the following to your `~/.config/alacritty/alacritty.toml`:
 
     ```toml
+    [general]
     import = [
       "~/.config/alacritty/catthode.toml"
     ]

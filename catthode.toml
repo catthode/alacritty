@@ -5,6 +5,7 @@
 background = "#000000"
 foreground = "#ffffff"
 dim_foreground = "#b3b3b3"
+bright_foreground = "#ffffff"
 
 [colors.cursor]
 text = "#000000"
@@ -67,3 +68,11 @@ blue = "#9cd9e6"
 magenta = "#eba4be"
 cyan = "#aee6d6"
 white = "#b3b3b3"
+
+[[colors.indexed_colors]]
+index = 16
+color = "#f08d49"
+
+[[colors.indexed_colors]]
+index = 17
+color = "#fae2c8"
